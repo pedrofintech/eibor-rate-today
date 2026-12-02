@@ -1,16 +1,7 @@
 {
   "_readme": "Data for the EIBOR tool on brokermatch.ae/eibor-rate-today. Replace every \"X.XX\" with the official CBUAE fixings from https://www.centralbank.ae/en/forex-eibor/eibor-rates/ (values as numbers, e.g. 4.312 - not strings). referenceDate = date of the latest fixing (DD/MM/YYYY). series = daily fixings, OLDEST FIRST, keys: on (overnight), w1 (1 week), m1, m3, m6, m12. history = monthly averages (d: YYYY-MM), OLDEST FIRST, used by the 1-year chart. Keep at least 2 rows in series (the change column compares the last two) and up to 30 for the daily table; 12 rows in history.",
-  "referenceDate": "30/11/2026",
+  "referenceDate": "01/12/2026",
   "series": [
-    {
-      "d": "29/09/2026",
-      "on": 3.72138,
-      "w1": 4.04485,
-      "m1": 4.08079,
-      "m3": 4.34274,
-      "m6": 4.58888,
-      "m12": 5.10969
-    },
     {
       "d": "30/09/2026",
       "on": 3.69647,
@@ -406,16 +397,18 @@
       "m3": 4.41238,
       "m6": 4.6915,
       "m12": 4.79247
+    },
+    {
+      "d": "01/12/2026",
+      "on": 3.71305,
+      "w1": 3.98078,
+      "m1": 4.26881,
+      "m3": 4.43819,
+      "m6": 4.70531,
+      "m12": 4.71658
     }
   ],
   "history": [
-    {
-      "d": "2025-11",
-      "m1": 3.95888,
-      "m3": 3.78467,
-      "m6": 3.69609,
-      "m12": 3.73372
-    },
     {
       "d": "2025-12",
       "m1": 3.75751,
@@ -499,6 +492,13 @@
       "m3": 4.35743,
       "m6": 4.59255,
       "m12": 4.81893
+    },
+    {
+      "d": "2026-12",
+      "m1": 4.26881,
+      "m3": 4.43819,
+      "m6": 4.70531,
+      "m12": 4.71658
     }
   ]
 }
